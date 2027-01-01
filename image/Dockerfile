@@ -17,7 +17,7 @@
 #
 # The base is pinned by its index digest too, from:
 #   docker buildx imagetools inspect mysteriumnetwork/myst:1.39.7-alpine
-FROM mysteriumnetwork/myst:1.39.7-alpine@sha256:9b3cbf9aab301f618be7c2f88b0bcaa0a19ccb6c09c0527dfa5ccad3490c59a6
+FROM mysteriumnetwork/myst:1.43.10-alpine@sha256:ab89c632767a79be984f95ffe5d64aeada9465737b8b8845b4843a0de9202f63
 # python3 (alpine main, 3.12) runs the supervisor and dashboard; py3-bcrypt
 # (community, 4.3.0) hashes the NodeUI password the way myst expects.
 RUN apk add --no-cache python3 py3-bcrypt
